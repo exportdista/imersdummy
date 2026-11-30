@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iMersbiOS</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+:root {
+  --bg-light: linear-gradient(135deg,#c7d2fe,#fbcfe8,#a5f3fc);
+  --bg-dark: linear-gradient(135deg,#020617,#0f172a,#020617);
+}
+
+body.light { background: var(--bg-light); color:#0f172a; }
+body.dark { background: var(--bg-dark); color:#f1f5f9; }
+
+.wrapper { max-width:420px; width:100%; }
+
+.glass {
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(25px);
+  border:1px solid rgba(255,255,255,0.3);
+}
+
+.dark .glass {
+  background: rgba(15,23,42,0.6);
+  border:1px solid rgba(255,255,255,0.08);
+}
+
+.text-soft { color:rgba(15,23,42,0.7); }
+.dark .text-soft { color:rgba(226,232,240,0.75); }
+
+.gradient-text {
+  background: linear-gradient(90deg,#6366f1,#ec4899,#06b6d4);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+</style>
+</head>
+
+<body class="light flex justify-center py-6 transition-all duration-500">
+
+<div class="wrapper px-4 space-y-5">
+
+<!-- TOGGLE -->
+<div class="flex justify-end">
+  <button onclick="toggleMode()" class="glass px-3 py-1 rounded-full text-xs">
+    🌙 / ☀️
+  </button>
+</div>
+
+<!-- HERO -->
+<div class="glass p-5 rounded-2xl text-center space-y-3">
+  <h1 class="font-bold text-lg gradient-text">
+    Bio lo cuma jadi tempat numpuk link?
+  </h1>
+  <p class="text-soft text-sm">
+    Orang buka. Scroll dikit. Langsung pergi.
+  </p>
+</div>
+
+<!-- IMAGE -->
+<div class="glass p-2 rounded-2xl">
+  <img src="https://imersnesia.com/wp-content/uploads/2026/04/Gemini_Generated_Image_70qndm70qndm70qn.webp" class="rounded-xl w-full">
+</div>
+
+<!-- PAIN -->
+<div class="glass p-4 rounded-2xl text-sm space-y-2">
+  <p class="font-semibold text-red-500">
+    Gak rapi. Gak jelas. Gak niat.
+  </p>
+  <p class="text-soft">
+    Orang langsung pergi sebelum mereka sempat kenal lo.
+  </p>
+</div>
+
+<!-- FEATURES -->
+<div class="glass p-4 rounded-2xl space-y-3">
+  <h2 class="text-sm font-semibold gradient-text">Kenapa iMersbiOS?</h2>
+
+  <p class="text-soft text-sm">✔ Tampilan clean & profesional</p>
+  <p class="text-soft text-sm">✔ Tanpa hosting ribet</p>
+  <p class="text-soft text-sm">✔ Edit langsung dari Google Sheet</p>
+  <p class="text-soft text-sm">✔ Unlimited Bio Pages — bikin sebanyak yang lo mau</p>
+</div>
+
+<!-- TITLE -->
+<div class="text-center text-sm font-semibold gradient-text">
+  Pilih Cara Main Lo
+</div>
+
+<!-- FREE -->
+<div class="glass p-4 rounded-2xl text-center space-y-2">
+  <p class="text-sm font-semibold">Gratis (Personal License)</p>
+  <p class="line-through text-xs opacity-50">Rp 29.000</p>
+  <p class="text-xl font-bold text-green-400">Rp 0</p>
+
+  <ul class="text-xs space-y-1">
+    <li>✔ File Google Sheet</li>
+    <li>✔ File Frontend Tailwind</li>
+    <li>✔ Unlimited Bio Pages</li>
+  </ul>
+
+  <a href="https://wa.me/6281234567890?text=Halo%20gue%20mau%20ambil%20iMersbiOS%20versi%20GRATIS" target="_blank"
+  class="block w-full py-2 rounded-xl bg-white text-black text-sm font-medium text-center">
+    Ambil Gratis
+  </a>
+</div>
+
+<!-- RESELLER -->
+<div class="glass p-4 rounded-2xl space-y-2 border border-pink-400 relative">
+
+  <div class="absolute top-2 right-2 text-[10px] px-2 py-1 rounded-full bg-gradient-to-r from-pink-500 to-indigo-500 text-white">
+    HOT
+  </div>
+
+  <p class="text-sm font-semibold">Reseller Rights 🔥</p>
+  <p class="line-through text-xs opacity-50">Rp 99.000</p>
+  <p class="text-xl font-bold text-pink-400">Rp 19.000</p>
+
+  <ul class="text-xs space-y-1">
+    <li>✔ File Google Sheet</li>
+    <li>✔ File Frontend Tailwind</li>
+    <li>✔ Unlimited Bio Pages</li>
+    <li>✔ Sales Page HTML</li>
+    <li>✔ Access Page HTML</li>
+    <li>✔ Bonus iMers AI Banner Generator</li>
+  </ul>
+
+  <div class="glass p-3 rounded-xl text-xs">
+    <b class="text-pink-400">Hak Jual Berantai</b><br>
+    Pembeli lo mendapatkan hak yang sama seperti lo.<br>
+    Harga jual wajib sama — Rp 19.000.
+  </div>
+
+  <a href="https://wa.me/6281234567890?text=Halo%20gue%20mau%20ambil%20Reseller%20iMersbiOS%2019K" target="_blank"
+  class="block w-full py-2 rounded-xl bg-gradient-to-r from-pink-500 to-indigo-500 text-white text-sm font-medium text-center">
+    Ambil Reseller
+  </a>
+</div>
+
+<!-- PREVIEW -->
+<a href="https://wa.me/6281234567890?text=Halo%20boleh%20lihat%20preview%20iMersbiOS%3F" target="_blank"
+class="block w-full py-2 rounded-xl bg-gradient-to-r from-indigo-500 to-blue-500 text-white text-sm font-medium text-center">
+  Preview iMersbiOS
+</a>
+
+<!-- FAQ -->
+<div class="glass p-4 rounded-2xl space-y-3 text-xs">
+
+  <div>
+    <p class="font-semibold text-indigo-400">Perlu hosting?</p>
+    <p class="text-soft">Tidak. Bisa langsung dipakai.</p>
+  </div>
+
+  <div>
+    <p class="font-semibold text-pink-400">Bisa custom domain?</p>
+    <p class="text-soft">Bisa kalau mau upgrade.</p>
+  </div>
+
+  <div>
+    <p class="font-semibold text-cyan-400">Reseller bisa jual lagi?</p>
+    <p class="text-soft">Iya. Bahkan pembeli lo juga bisa jual lagi.</p>
+  </div>
+
+</div>
+
+<!-- CLOSING -->
+<div class="glass p-4 rounded-2xl text-center text-sm space-y-1">
+  <p class="text-soft">
+    Orang gak pernah bilang bio lo jelek.
+  </p>
+  <p class="font-semibold">
+    Mereka cuma gak balik lagi.
+  </p>
+</div>
+
+<!-- FOOTER -->
+<div class="text-center text-xs opacity-60">
+  © iMersbiOS — Build simple. Look serious.
+</div>
+
+</div>
+
+<script>
+function toggleMode(){
+  document.body.classList.toggle("dark");
+  document.body.classList.toggle("light");
+}
+</script>
+
+</body>
+</html>
